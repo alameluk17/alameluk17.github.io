@@ -18,3 +18,7 @@ npm run preview
 ```
 
 The production site is generated in `dist/`. The supplied resume is served from `public/resume.pdf`.
+
+## GitHub Pages deployment
+
+The workflow in `.github/workflows/deploy.yml` deploys the site on pushes to `main` or when manually started from the Actions tab. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
